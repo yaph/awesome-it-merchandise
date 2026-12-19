@@ -12,10 +12,9 @@ A curated list of merchandise offerings related to information technology. All l
 ## Nonprofit Organizations
 
 * [Apache Software Foundation Merchandise](https://www.apache.org/foundation/buy_stuff.html) - A list of entities who sell Apache-branded merchandise and contribute profits back to the ASF.
-* [Code.org](https://www.code.org/shop) - T-shirts, stickers, buttons, swag kits, posters, and classroom supplies to promote Code.org, organizers of the annual Hour of Code.
-* [Electronic Frontier Foundation Shop](https://supporters.eff.org/shop) - Stickers, posters and clothing to support the work on defending civil liberties in the digital world.
+* [Electronic Frontier Foundation Shop](https://shopeff.org/) - Stickers, posters and clothing to support the work on defending civil liberties in the digital world.
 * [Internet Archive Store](https://store.archive.org/) - Clothing, accessories and more to support the digital library of Internet sites and other cultural artifacts in digital form.
-* [NumFOCUS Shop](https://shop.spreadshirt.com/numfocus/) - Clothing and accessories featuring logos of projects like julia, matplotlib, pandas and pydata that are supported by NumFOCUS. Referred from: https://numfocus.org/
+* [NumFOCUS Shop](https://numfocus.myspreadshop.com/) - Clothing and accessories featuring logos of projects like julia, matplotlib, pandas and pydata that are supported by NumFOCUS. Referred from: https://numfocus.org/
 * [Open Source Initiative Store](https://opensourceinitiative.myspreadshop.com/) - Merchandise store to support open source advocacy and inter community work.
 * [Wikipedia Store](https://store.wikimedia.org/) - Buy Wikipedia apparel to thank a volunteer who helps make Wikipedia possible.
 
@@ -28,7 +27,6 @@ A curated list of merchandise offerings related to information technology. All l
 
 * [Blender Store](https://store.blender.org/) - Buy clothes, stickers, books, accessories and more to support Blender projects (open movies and software development). The Blender Store is operated by Blender Institute in Amsterdam, the Netherlands.
 * [Gentoo Linux Merchandise](https://www.gentoo.org/inside-gentoo/stores/) - Stores offering Gentoo products, some of them have been licensed to use the Gentoo Logo by either the Gentoo Foundation Inc or Friends of Gentoo e.V.
-* [GNOME Merchandise](https://shop.gnome.org/) - GNOME's very own merch shop.
 * [Inkscape Merchandise](https://inkscape-shop.myspreadshop.com/) - Merchandise for the free vector graphics software.
 * [Linux Mint Store](https://www.linuxmint.com/store.php) - Clothes featuring the Linux Mint logo and hardware running Linux Mint.
 * [The Joomla! Shop](https://community.joomla.org/the-joomla-shop.html) - Clothing and accessories for the Joomla! Content Management System.
