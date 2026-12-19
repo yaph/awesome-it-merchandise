@@ -12,10 +12,9 @@ A curated list of merchandise offerings related to information technology. All l
 ## Nonprofit Organizations
 
 * [Apache Software Foundation Merchandise](https://www.apache.org/foundation/buy_stuff.html) - A list of entities who sell Apache-branded merchandise and contribute profits back to the ASF.
-* [Code.org](https://www.code.org/shop) - T-shirts, stickers, buttons, swag kits, posters, and classroom supplies to promote Code.org, organizers of the annual Hour of Code.
-* [Electronic Frontier Foundation Shop](https://supporters.eff.org/shop) - Stickers, posters and clothing to support the work on defending civil liberties in the digital world.
+* [Electronic Frontier Foundation Shop](https://shopeff.org/) - Stickers, posters and clothing to support the work on defending civil liberties in the digital world.
 * [Internet Archive Store](https://store.archive.org/) - Clothing, accessories and more to support the digital library of Internet sites and other cultural artifacts in digital form.
-* [NumFOCUS Shop](https://shop.spreadshirt.com/numfocus/) - Clothing and accessories featuring logos of projects like julia, matplotlib, pandas and pydata that are supported by NumFOCUS. Referred from: https://numfocus.org/
+* [NumFOCUS Shop](https://numfocus.myspreadshop.com/) - Clothing and accessories featuring logos of projects like julia, matplotlib, pandas and pydata that are supported by NumFOCUS. Referred from: https://numfocus.org/
 * [Open Source Initiative Store](https://opensourceinitiative.myspreadshop.com/) - Merchandise store to support open source advocacy and inter community work.
 * [Wikipedia Store](https://store.wikimedia.org/) - Buy Wikipedia apparel to thank a volunteer who helps make Wikipedia possible.
 
@@ -31,7 +30,6 @@ A curated list of merchandise offerings related to information technology. All l
 * [Debian Merchandise](https://www.debian.org/events/merchandise) - A list of vendors offering Debian merchandise. Some of them contribute a portion of their sales back to Debian.
 * [elementary Store](https://store.elementary.io/) - Clothing, mugs, laptop sleeves, posters and more. Every purchase goes towards developing elementary OS, its apps and its services.
 * [Gentoo Linux Merchandise](https://www.gentoo.org/inside-gentoo/stores/) - Stores offering Gentoo products, some of them have been licensed to use the Gentoo Logo by either the Gentoo Foundation Inc or Friends of Gentoo e.V.
-* [GNOME Merchandise](https://shop.gnome.org/) - GNOME's very own merch shop.
 * [Inkscape Merchandise](https://inkscape-shop.myspreadshop.com/) - Merchandise for the free vector graphics software.
 * [KDE MetaStore](https://kde.org/stuff/metastore/) - A list of places to buy KDE t-shirts, books, mugs and more, including the KDE e.V. Cafepress store.
 * [KiCad Store](https://shop.kicad.org/) - T-shirts, hats, mugs, water bottles and patches to show your support for the KiCad EDA suite.
