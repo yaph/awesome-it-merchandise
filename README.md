@@ -26,13 +26,31 @@ A curated list of merchandise offerings related to information technology. All l
 
 ## Open Source Software
 
+* [AlmaLinux Shop](https://shop.almalinux.org/) - Shirts, hoodies, hats, mugs and stickers from the official shop of the community-owned enterprise Linux distribution.
 * [Blender Store](https://store.blender.org/) - Buy clothes, stickers, books, accessories and more to support Blender projects (open movies and software development). The Blender Store is operated by Blender Institute in Amsterdam, the Netherlands.
+* [Debian Merchandise](https://www.debian.org/events/merchandise) - A list of vendors offering Debian merchandise. Some of them contribute a portion of their sales back to Debian.
+* [elementary Store](https://store.elementary.io/) - Clothing, mugs, laptop sleeves, posters and more. Every purchase goes towards developing elementary OS, its apps and its services.
 * [Gentoo Linux Merchandise](https://www.gentoo.org/inside-gentoo/stores/) - Stores offering Gentoo products, some of them have been licensed to use the Gentoo Logo by either the Gentoo Foundation Inc or Friends of Gentoo e.V.
 * [GNOME Merchandise](https://shop.gnome.org/) - GNOME's very own merch shop.
 * [Inkscape Merchandise](https://inkscape-shop.myspreadshop.com/) - Merchandise for the free vector graphics software.
+* [KDE MetaStore](https://kde.org/stuff/metastore/) - A list of places to buy KDE t-shirts, books, mugs and more, including the KDE e.V. Cafepress store.
+* [KiCad Store](https://shop.kicad.org/) - T-shirts, hats, mugs, water bottles and patches to show your support for the KiCad EDA suite.
+* [Krita Shop](https://krita.org/en/shop/) - Merchandise and training material for the digital painting application. All proceeds go to support the development of Krita.
 * [Linux Mint Store](https://www.linuxmint.com/store.php) - Clothes featuring the Linux Mint logo and hardware running Linux Mint.
+* [Mastodon Merch Store](https://shop.joinmastodon.org/) - T-shirts, hoodies, pins and stickers from the official store of the decentralized social media platform.
+* [Matrix.org Merch Store](https://shop.matrix.org/) - Hoodies and t-shirts for the open communication protocol. All merchandise proceeds go to the Matrix.org Foundation.
+* [Neovim Store](https://store.neovim.io/) - Official clothing, mugs, mouse pads and stickers for the Vim-based text editor.
+* [OpenRefine Store](https://store.openrefine.org/) - Stickers and hoodies to support the development of the open source data cleaning tool.
+* [openSUSE Shop](https://shop.opensuse.org/) - Links to official openSUSE merchandise offered by FreeWear, HELLOTUX and openshop.
+* [Rocky Linux Merchandise](https://rockylinux.org/contribute/shop) - A list of vendors selling official Rocky Linux merchandise, all of which ship globally.
+* [Ruby on Rails Merch Store](https://merch.rubyonrails.org/) - Official t-shirts, hoodies, caps and mugs for the web application framework.
+* [Signal Store](https://shop.signal.org/) - T-shirts, long-sleeves and tote bags from the official store of the private messaging app.
 * [The Joomla! Shop](https://community.joomla.org/the-joomla-shop.html) - Clothing and accessories for the Joomla! Content Management System.
+* [UBports Shop](https://ubports.com/shop) - Hoodies, Yumi plush toys, stickers and desk items. Every order helps pay for Ubuntu Touch development.
+* [Ubuntu MATE Emporium](https://ubuntu-mate.org/shop/) - Books, apparel, mugs and more for the Ubuntu flavor featuring the MATE desktop.
+* [Ubuntu Studio Merchandise](https://www.ubuntustudio.org/merchandise/) - Embroidered and printed clothing and mugs for the multimedia-focused Ubuntu flavor, sold by HELLOTUX and Spreadshirt.
 * [webpack Shop](https://webpack.threadless.com/) - Custom shirts and prints featuring the logo of the JavaScript module bundler. Referred from: https://webpack.js.org/
+* [WordPress Mercantile](https://mercantile.wordpress.org/) - T-shirts, mugs, stickers and Wapuu in every form from the official WordPress merch store.
 
 ## Programming Languages
 
